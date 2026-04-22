@@ -2,6 +2,7 @@
 session_start();
 ?>
 
+
 <!DOCTYPE html>
 <html lang="nl">
 
@@ -15,7 +16,7 @@ session_start();
 </head>
 
 <body>
-    <div class="nav">
+    <div  class="nav">
     <?php if (isset($_SESSION['is_admin']) && $_SESSION['is_admin'] === true): ?>
         <a href="/SAAD-WALEED/admin/add_riddle.php">Add Riddle</a>
         <a href="/SAAD-WALEED/admin/show_all_riddles.php">Show All Riddles</a>
