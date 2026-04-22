@@ -1,0 +1,13 @@
+
+<nav>
+    <a href="/p3_php/Hoofdopdracht/pages/home.php">Home</a>
+    <a href="/p3_php/Hoofdopdracht/verwerk.php">Toevoegen</a>
+
+    <button id="darkModeBtn">Dark Mode</button>
+</nav>    
+
+
+
+
+
+
